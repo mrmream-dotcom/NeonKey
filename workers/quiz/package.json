@@ -9,7 +9,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "devDependencies": {
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.169.1"
   },
   "overrides": {
     "ws": "^8.23.0"
