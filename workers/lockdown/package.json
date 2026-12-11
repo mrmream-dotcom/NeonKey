@@ -11,7 +11,7 @@
     "preview": "node scripts/preview.mjs"
   },
   "devDependencies": {
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.171.1"
   },
   "overrides": {
     "ws": "^8.23.0"
