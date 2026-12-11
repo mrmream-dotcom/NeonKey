@@ -15,7 +15,7 @@
     "stripe": "^23.1.0"
   },
   "devDependencies": {
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.171.1"
   },
   "overrides": {
     "ws": "^8.23.0"
