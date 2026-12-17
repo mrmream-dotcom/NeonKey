@@ -322,7 +322,8 @@ const jsonLdHtml = JSON.stringify(jsonLd).replace(/</g, '\\u003c');
 </Base>
 
 <style>
-  .home-hero { padding: clamp(1.5rem, 5vw, 4rem) 0 var(--section-y-sm); }
+  /* clip the decorative key on phones so the page doesn't scroll sideways */
+  .home-hero { padding: clamp(1.5rem, 5vw, 4rem) 0 var(--section-y-sm); overflow-x: hidden; overflow-x: clip; }
   .home-top { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: var(--space-6); }
   .home-stage { height: clamp(380px, 40vw, 540px); }
   .home-kicker { margin: 0 0 var(--space-4); }
